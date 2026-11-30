@@ -32,7 +32,7 @@ Now, imagine a mirror biological system that would have the opposite chirality (
 
 Mirror bacteria would be biochemically incompatible with current organisms. For instance,
 
-- they likely wouldn't be affected by many existing antibiotics
+- they likely wouldn't be affected by many existing antibiotics (though a few, such as achiral antibiotics, might still work)
 - they likely wouldn't be digestible by most organisms
 - our enzymes could not break down their molecules
 - they could not digest many of our chiral food sources (by symmetry)
@@ -61,7 +61,7 @@ Of course, a lot has to conveniently (inconveniently) go wrong for that particul
 
 At the moment, scientists can create some complex mirror-image biomolecules. However, a full mirror organism has not been synthesized. The reason mirror biomolecule research is being done is its potential benefits for understanding origin-of-life science, astrobiology, and medical and drug development. The timelines for synthesizing a full mirror organism are generally estimated to be at least a decade away, given current (~2026) technological and scientific trends.
 
-[38 scientists](https://doi.org/10.1126/science.ads9158), including a Nobel prize winner, have warned that building mirror life is too risky.
+[38 scientists](https://doi.org/10.1126/science.ads9158), including a Nobel prize winner, have warned that building mirror life is too risky. They also published a [300-page technical report](https://purl.stanford.edu/cv716pj4036) setting out the evidence in detail.
 
 Think tanks such as the [Carnegie Endowment for International Peace](https://carnegieendowment.org/programs/technology-and-international-affairs/collections/mirror-life-policy-working-group) are arguing for anticipatory governance and policy to prevent such life from being created.
 
@@ -70,3 +70,11 @@ Workshops and debates on ethics, risk mitigation, and policy frameworks are bein
 It is being [suggested](https://carnegieendowment.org/posts/2025/10/mirror-life-bacteria-risks-prevention) that research funders should pledge not to support mirror-bacteria creation research specifically, while allowing other mirror biomolecule work to continue.
 
 Humanity may be capable of creating a form of life fundamentally incompatible with the ecosystem that sustains us. Whether we should matters just as much as whether we can.
+
+## Further reading
+
+- [Confronting risks of mirror life](https://doi.org/10.1126/science.ads9158), the 2024 *Science* paper by 38 scientists
+- [Technical Report on Mirror Bacteria: Feasibility and Risks](https://purl.stanford.edu/cv716pj4036), the full report behind the paper
+- [Carnegie Endowment's Mirror Life Policy Working Group](https://carnegieendowment.org/programs/technology-and-international-affairs/collections/mirror-life-policy-working-group)
+- [Mirror Biology Dialogues Fund](https://www.mbdialogues.org/)
+- [Bluedot Impact's free biosecurity course](https://bluedot.org/courses/biosecurity)
