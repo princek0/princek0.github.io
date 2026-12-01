@@ -380,3 +380,33 @@ video {
     animation: none;
   }
 }
+
+.social-links {
+  display: flex;
+  gap: 2.1rem;
+  margin: 2.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.social-links a {
+  display: block;
+  margin: -0.5rem;
+  padding: 0.5rem;
+  color: var(--ink);
+  line-height: 0;
+  transition:
+    color 0.15s ease,
+    transform 0.15s ease;
+}
+
+.social-links a:hover {
+  color: var(--ink-muted);
+  transform: translateY(-1px);
+}
+
+.social-links svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  fill: currentColor;
+}
